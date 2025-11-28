@@ -90,3 +90,4 @@ A secure, biometric-enabled attendance management system built with React, Supab
 ## 📄 License
 
 This project is licensed under the MIT License.
+# ai-attendance-system
